@@ -17,7 +17,6 @@ This repository is temporary. Switch to the official llama.cpp CUDA server image
 Successful builds on `main` push:
 
 - `ghcr.io/txmcanally/llama-cpp-dory:c7a2009584dce855eb7dece379010e89f1ceb521`
-- `ghcr.io/txmcanally/llama-cpp-dory:latest`
 
 The GitHub Actions workflow runs only on GitHub-hosted `ubuntu-latest` runners.
 

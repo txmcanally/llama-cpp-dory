@@ -4,7 +4,7 @@ FROM nvidia/cuda:12.8.0-devel-ubuntu22.04 AS build
 
 ARG LLAMA_REPO=https://github.com/shan18/llama.cpp.git
 ARG LLAMA_BRANCH=nemotron-academia
-ARG LLAMA_COMMIT=c7a2009584dce855eb7dece379010e89f1ceb521
+ARG LLAMA_COMMIT
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \

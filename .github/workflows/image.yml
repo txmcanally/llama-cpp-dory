@@ -50,7 +50,6 @@ jobs:
           context: .
           platforms: linux/amd64
           push: false
-          load: true
           build-args: |
             LLAMA_COMMIT=${{ env.LLAMA_COMMIT }}
           tags: |
@@ -93,4 +92,3 @@ jobs:
             LLAMA_COMMIT=${{ env.LLAMA_COMMIT }}
           tags: |
             ${{ env.IMAGE }}:${{ env.LLAMA_COMMIT }}
-            ${{ env.IMAGE }}:latest
