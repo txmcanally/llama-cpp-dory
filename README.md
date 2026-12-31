@@ -18,8 +18,6 @@ Successful builds on `main` push:
 
 - `ghcr.io/txmcanally/llama-cpp-dory:c7a2009584dce855eb7dece379010e89f1ceb521`
 
-The image `ENTRYPOINT` is `/opt/llama/llama-server`. The Kubernetes manifest also sets that command explicitly.
-
 The GitHub Actions workflow runs only on GitHub-hosted `ubuntu-latest` runners.
 
 ## License
