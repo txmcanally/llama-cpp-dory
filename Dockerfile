@@ -57,3 +57,4 @@ RUN test -x /opt/llama/llama-server \
 
 WORKDIR /models
 EXPOSE 8080
+ENTRYPOINT ["/opt/llama/llama-server"]
